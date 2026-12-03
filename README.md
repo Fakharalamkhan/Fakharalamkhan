@@ -2,7 +2,7 @@
 
 **AI & Software Engineer** · **M.Sc. Natural Language Processing** @ University of Trier, Germany
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/fakhr-e-alam-khan)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/fakhrealamkhan)
 [![Portfolio](https://img.shields.io/badge/Portfolio-fakhar.netlify.app-194BA0?style=flat-square&logo=netlify&logoColor=white)](https://fakhar.netlify.app/)
 [![Email](https://img.shields.io/badge/Email-s2fakhan%40uni--trier.de-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:s2fakhan@uni-trier.de)
 [![TIESi App Store](https://img.shields.io/badge/Shipped_App-TIESi_(App_Store)-000000?style=flat-square&logo=apple&logoColor=white)](https://apps.apple.com/us/app/tiesi/id6826908002)
