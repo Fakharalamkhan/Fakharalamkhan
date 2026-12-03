@@ -5,7 +5,6 @@
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/fakhrealamkhan)
 [![Portfolio](https://img.shields.io/badge/Portfolio-fakhar.netlify.app-194BA0?style=flat-square&logo=netlify&logoColor=white)](https://fakhar.netlify.app/)
 [![Email](https://img.shields.io/badge/Email-s2fakhan%40uni--trier.de-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:s2fakhan@uni-trier.de)
-[![TIESi App Store](https://img.shields.io/badge/Shipped_App-TIESi_(App_Store)-000000?style=flat-square&logo=apple&logoColor=white)](https://apps.apple.com/us/app/tiesi/id6826908002)
 [![DermaGlow Beauty](https://img.shields.io/badge/Shipped_App-DermaGlow_Beauty-2E7D32?style=flat-square&logo=googlechrome&logoColor=white)](https://dermaglowbeauty.com/)
 
 ---
@@ -18,16 +17,15 @@
 
 ---
 
-### Featured Systems & Open-Source Projects
+### Featured Open-Source Projects & Shipped Work
 
 | Project | Focus | Highlights |
 |---|---|---|
-| **[TIESi](https://apps.apple.com/us/app/tiesi/id6826908002)** *(App Store & Google Play)* | AI Agents · Mobile · AWS | React Native (Expo) mobile app + Python agent (LangChain DeepAgents SDK, LangSmith tracing) with semantic demand-supply matching and meeting skills. |
-| **[DermaGlow Beauty](https://dermaglowbeauty.com/)** | React Native · CI/CD | Cross-platform mobile frontend with offline state, cloud sync, REST API integrations, and automated build/release pipelines. |
 | **[Agent Valley](https://github.com/Fakharalamkhan/Agent-valley)** | Multi-Agent · Sandboxing | Modular Python/FastAPI multi-agent architecture with dynamic task routing, tool calling, sandboxed code execution, and Groq/Gemini model comparison. |
 | **[iOS Agent Shortcuts](https://github.com/Fakharalamkhan/ios-agent-shortcuts)** | Voice AI · SwiftUI · LangGraph | Voice and button-triggered cross-app assistant connecting native iOS `AppIntents` / `EventKit` to a FastAPI + LangGraph orchestrator with permission sandboxing. |
 | **[SocialLens](https://github.com/Fakharalamkhan/Social-Media-Crawler-Sentiment-Analyzer)** | Multilingual NLP · Dashboard | Async Python crawler + `XLM-RoBERTa` sentiment classifier across 100+ languages with rate limiting, SQLite WAL audit logging, and an interactive Chart.js dashboard. |
 | **[Confidence-Gated Self-Correction](https://github.com/Fakharalamkhan/confidence-gated-self-correction)** · **[Poster](https://github.com/Fakharalamkhan/nlp-research-poster)** | LLM Evaluation · Research | M.Sc. NLP research testing verbalized confidence, self-consistency, and P(True) gating on `Qwen2.5-7B-Instruct`. |
+| **[DermaGlow Beauty](https://dermaglowbeauty.com/)** | React Native · CI/CD | Cross-platform mobile frontend with offline state, cloud sync, REST API integrations, and automated build/release pipelines. |
 
 ---
 
