@@ -17,7 +17,7 @@
 
 ---
 
-### Featured Open-Source Projects & Shipped Work
+### Featured Open-Source Projects
 
 | Project | Focus | Highlights |
 |---|---|---|
@@ -25,7 +25,13 @@
 | **[iOS Agent Shortcuts](https://github.com/Fakharalamkhan/ios-agent-shortcuts)** | Voice AI · SwiftUI · LangGraph | Voice and button-triggered cross-app assistant connecting native iOS `AppIntents` / `EventKit` to a FastAPI + LangGraph orchestrator with permission sandboxing. |
 | **[SocialLens](https://github.com/Fakharalamkhan/Social-Media-Crawler-Sentiment-Analyzer)** | Multilingual NLP · Dashboard | Async Python crawler + `XLM-RoBERTa` sentiment classifier across 100+ languages with rate limiting, SQLite WAL audit logging, and an interactive Chart.js dashboard. |
 | **[Confidence-Gated Self-Correction](https://github.com/Fakharalamkhan/confidence-gated-self-correction)** · **[Poster](https://github.com/Fakharalamkhan/nlp-research-poster)** | LLM Evaluation · Research | M.Sc. NLP research testing verbalized confidence, self-consistency, and P(True) gating on `Qwen2.5-7B-Instruct`. |
-| **[DermaGlow Beauty](https://dermaglowbeauty.com/)** | React Native · CI/CD | Cross-platform mobile frontend with offline state, cloud sync, REST API integrations, and automated build/release pipelines. |
+
+---
+
+### Industry & Production Work
+- **Buildyar (Generative AI Engineer):** Built a Multi-Agentic Hybrid RAG system (sparse + dense retrieval with sub-agent skill routing), an internal CI/CD & DevSecOps agent platform (Bitbucket failure triage, Snyk/Harbor security review, staged canary rollouts), and contributed to **[TIESi](https://apps.apple.com/us/app/tiesi/id6826908002)** (React Native/Expo mobile app on AWS with a Python LangChain DeepAgents SDK agent and LangSmith observability).
+- **Updraft Labs Studio (App Developer):** Built the React Native mobile frontend for **[DermaGlow Beauty](https://dermaglowbeauty.com/)** alongside automated CI/CD build pipelines and AI-assisted documentation and refactoring checks.
+- **Cafevista AI (Software Engineer):** Built FastAPI and Node.js REST APIs on MySQL serving 800+ active users, maintained GitHub Actions CI/CD on Linux, and partnered with developers and DevOps on internal AI workflow tools evaluated with LangSmith traces.
 
 ---
 
